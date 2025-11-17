@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Лабораторна робота — Bootstrap</title>
+  <link href="style.css" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   
+</head>
+<body class="bg-light">
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Мій Сайт</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">🏠 Головна</a></li>
+        <li class="nav-item"><a class="nav-link" href="#feedback">⭐ Відгуки</a></li>
+        <li class="nav-item"><button class="btn btn-primary sign-in-btn" data-bs-toggle="modal" data-bs-target="#signInModal">Sign in</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="modal fade" id="signInModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Увійти</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" required />
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Пароль</label>
+            <input type="password" class="form-control" required />
+          </div>
+          <button type="submit" class="btn btn-success w-100">Увійти</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container_up">
+  <h1 class="text-center fade-in">Вітаємо на сайті</h1>
+  <p class="lead text-center fade-in">Сторінка створена з використанням Bootstrap.</p>
+</div>
+
+<section id="feedback" class="bg-white py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Відгуки користувачів</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="review-card">Автомобіль простий і зручний у використанні. Абсолютно недорогий. Ходова надзвичайно міцна та дешева в обслуговуванні. Чудова шумоізоляція.</div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="review-card">Машина для задоволення. Хороша керованість, стійкість на трасі. Ідеал для міста і подорожей.</div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="review-card">Маленька і маневрена, досить динамічна, але економна. Для сім'ї з 3–4 людей її повністю достатньо. Передні місця зручні, місця ззаду дещо менше.</div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="review-card">Авто дуже якісне, надійне, швидке, сучасне, економічне й ергономічне. Рекомендую!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<button id="toTop" class="btn btn-dark">Вгору ↑</button>
+
+<script>
+  const toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", () => {
+    toTop.style.display = window.scrollY > 200 ? "block" : "none";
+  });
+  toTop.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
